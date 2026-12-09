@@ -1,0 +1,11 @@
+{
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "The v0 chunk implementation does not reject empty input or nonpositive sizes, so it misses the documented edge_empty contract even when the visible example passes.",
+  "lesson": "For chunking, reject empty input and nonpositive sizes with ValueError; include the final partial batch when splitting nonempty input.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0"
+  ],
+  "predicted_delta_pp": 15.0,
+  "predicted_token_change_pct": 5.0
+}
